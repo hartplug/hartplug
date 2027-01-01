@@ -8,11 +8,16 @@ Cloud & Automation Engineer and Web Developer in Abuja, Nigeria. **I automate wh
 
 [Website](https://taiwophilip.com/) · [Walk into my 3D office](https://taiwophilip.com/intro/) · [Contact me](https://taiwophilip.com/contact.html)
 
-| Project | What it is |
-| --- | --- |
-| [Naija Business Skills](https://github.com/hartplug/naija-business-skills) | Free AI skills for Nigerian small businesses |
-| [Portfolio](https://github.com/hartplug/Portfolio) | My website, with a 3D office you can walk into |
-| [Project Sovereign](https://github.com/hartplug/project-sovereign) | A browser game: run a robotics company in Abuja |
-| [Museum of Web Concepts](https://github.com/hartplug/web-concept-museum) | A walk-through 3D museum of website designs |
+### Projects
+
+<p align="center">
+  <a href="https://github.com/hartplug/naija-business-skills"><img src="cards/skills.svg" width="816" alt="Naija Business Skills: 6 free AI skills for Nigerian small businesses"></a>
+  <a href="https://taiwophilip.com/"><img src="cards/portfolio.svg" width="406" alt="My portfolio: a 3D office you can walk into"></a>
+  <a href="https://hartplug.github.io/project-sovereign/"><img src="cards/sovereign.svg" width="406" alt="Project Sovereign: run a robotics company in Abuja"></a>
+  <a href="https://hartplug.github.io/web-concept-museum/"><img src="cards/museum.svg" width="406" alt="Museum of Web Concepts: 11 website designs to walk through"></a>
+  <a href="https://taiwophilip.com/contact.html"><img src="cards/contact.svg" width="406" alt="Work with me: tell me what costs you time"></a>
+</p>
+
+<p align="center">See the code: <a href="https://github.com/hartplug/naija-business-skills">Business Skills</a> · <a href="https://github.com/hartplug/Portfolio">Portfolio</a> · <a href="https://github.com/hartplug/project-sovereign">Project Sovereign</a> · <a href="https://github.com/hartplug/web-concept-museum">Museum</a></p>
 
 <sub>The window shows the weather in Abuja and the monitor shows my recent public work. Both refresh every few hours. Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>.</sub>
