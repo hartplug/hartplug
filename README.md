@@ -14,6 +14,7 @@ Cloud & Automation Engineer and Web Developer in Abuja, Nigeria. **I automate wh
   <a href="https://github.com/hartplug/naija-business-skills"><img src="cards/skills.svg" width="816" alt="Naija Business Skills: 6 free AI skills for Nigerian small businesses"></a>
   <a href="https://taiwophilip.com/"><img src="cards/portfolio.svg" width="406" alt="My portfolio: a 3D office you can walk into"></a>
   <a href="https://hartplug.github.io/project-sovereign/"><img src="cards/sovereign.svg" width="406" alt="Project Sovereign: run a robotics company in Abuja"></a>
+  <a href="https://taiwophilip.gumroad.com/l/fykymu"><img src="cards/template.svg" width="816" alt="3D Office Portfolio Template: your name on the wall, your website on the monitor. $39 on Gumroad"></a>
   <a href="https://hartplug.github.io/web-concept-museum/"><img src="cards/museum.svg" width="406" alt="Museum of Web Concepts: 11 website designs to walk through"></a>
   <a href="https://taiwophilip.com/contact.html"><img src="cards/contact.svg" width="406" alt="Work with me: tell me what costs you time"></a>
 </p>
